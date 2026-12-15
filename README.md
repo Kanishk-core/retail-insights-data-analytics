@@ -93,7 +93,7 @@ Loaded the prepared dataset into the `retail_insights` database, in the `public.
 Implemented ten business-oriented SQL questions:
 
 | No. | Business Question |
-|---|---|
+|---:|---|
 | 1 | Recorded purchase amount by gender |
 | 2 | Discount users spending at or above the overall average |
 | 3 | Top five products by average review rating |
@@ -124,8 +124,8 @@ Dashboard components:
 
 - Three KPI cards: customer count, average purchase amount and average review rating.
 - Subscription-status donut chart.
-- Revenue and sales comparisons by category.
-- Revenue and sales comparisons by age group.
+- Recorded purchase amount and customer-record comparisons by category.
+- Recorded purchase amount and customer-record comparisons by age group.
 - Four slicer groups: subscription, gender, category and shipping type.
 
 ## Key Findings
@@ -170,13 +170,25 @@ Based on the analysis:
 - Explore predictive analytics and machine learning.
 - Develop richer dashboard drill-through and customer segmentation.
 
+## Dataset Attribution and Project Reference
+
+The original customer shopping behavior dataset was obtained from the public GitHub repository by **Amlan Mohanty**.
+
+- **Original Repository:** [Customer Trends Data Analysis — Amlan Mohanty](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
+- **Dataset:** `customer_shopping_behavior.csv`
+- **Original License:** MIT, as stated in the source repository.
+
+The original project and its associated learning tutorial served as a reference during the development of this project.
+
+The data preparation, analytical workflow, SQL analysis, documentation and Power BI implementation presented in this repository reflect my own project work. The original dataset creator is credited for the supplied dataset and source material.
+
 ## Author
 
 **Kanishk Jaiswal**
 
 Bachelor of Computer Applications (BCA) — Computer Science  
 Microtek College of Management and Technology  
-Mahatma Gandhi Kashi Vidyapeeth, Varanasi
+Mahatma Gandhi Kashi Vidyapith, Varanasi
 
 - GitHub: [Kanishk-core](https://github.com/Kanishk-core)
 - LinkedIn: [Kanishk Jaiswal](https://www.linkedin.com/in/kanishk-jaiswal-5k/)
